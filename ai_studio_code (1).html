@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy & Terms of Service - Smart X Ethiopian</title>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Base Reset & Variables */
+        :root {
+            --bg-color: #0F172A;
+            --card-bg: #1E293B;
+            --text-primary: #F8FAFC;
+            --text-secondary: #94A3B8;
+            --accent-color: #3B82F6;
+            --accent-hover: #60A5FA;
+            --border-color: #334155;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            line-height: 1.7;
+            padding: 0;
+            margin: 0;
+        }
+
+        /* Container */
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        /* Header */
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 8px;
+            letter-spacing: -0.025em;
+        }
+
+        header p {
+            color: var(--text-secondary);
+            font-size: 1rem;
+        }
+
+        .last-updated {
+            display: inline-block;
+            margin-top: 12px;
+            font-size: 0.85rem;
+            color: var(--accent-color);
+            background-color: rgba(59, 130, 246, 0.1);
+            padding: 4px 12px;
+            border-radius: 9999px;
+            font-weight: 500;
+        }
+
+        /* Navigation Links */
+        .nav-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .nav-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 500;
+            transition: color 0.2s ease;
+            padding: 6px 12px;
+            border-radius: 6px;
+        }
+
+        .nav-links a:hover {
+            color: var(--text-primary);
+            background-color: var(--card-bg);
+        }
+
+        /* Card Component */
+        .card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 40px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+
+        /* Typography inside Content */
+        h2 {
+            font-size: 1.75rem;
+            color: var(--text-primary);
+            margin-bottom: 20px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid var(--border-color);
+        }
+
+        h3 {
+            font-size: 1.2rem;
+            color: var(--text-primary);
+            margin-top: 24px;
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+
+        p {
+            color: var(--text-secondary);
+            margin-bottom: 16px;
+            font-size: 0.975rem;
+        }
+
+        ul {
+            margin-left: 20px;
+            margin-bottom: 20px;
+            color: var(--text-secondary);
+        }
+
+        li {
+            margin-bottom: 8px;
+            font-size: 0.975rem;
+        }
+
+        a {
+            color: var(--accent-color);
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        a:hover {
+            color: var(--accent-hover);
+            text-decoration: underline;
+        }
+
+        /* Contact Grid */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .contact-item {
+            background-color: rgba(15, 23, 42, 0.5);
+            padding: 16px;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+        }
+
+        .contact-label {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--text-secondary);
+            margin-bottom: 4px;
+        }
+
+        .contact-value {
+            font-size: 1rem;
+            font-weight: 500;
+            color: var(--text-primary);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            margin-top: 60px;
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px 15px;
+            }
+
+            .card {
+                padding: 24px;
+            }
+
+            header h1 {
+                font-size: 2rem;
+            }
+
+            .nav-links {
+                flex-direction: column;
+                align-items: center;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <h1>Smart X Ethiopian</h1>
+            <p>Privacy Policy & Terms of Service</p>
+            <div class="last-updated" id="last-updated-container">
+                Last Updated: <span id="last-updated-date">Loading...</span>
+            </div>
+        </header>
+
+        <!-- Navigation Links -->
+        <div class="nav-links">
+            <a href="#privacy">Privacy Policy</a>
+            <a href="#terms">Terms of Service</a>
+            <a href="#contact">Contact Us</a>
+        </div>
+
+        <!-- Privacy Policy Card -->
+        <div id="privacy" class="card">
+            <h2>Privacy Policy</h2>
+            <p>This Privacy Policy describes how we collect, use, process, and share your information when you use the Smart X Ethiopian mobile application. By using our application, you agree to the collection and use of information in accordance with this policy.</p>
+            
+            <h3>1. Information Collection and Use</h3>
+            <p>To provide a functional and optimized experience, our app may process certain types of data. This includes structural interactions within the app, local user configuration preferences, and identifiers necessary to maintain basic services.</p>
+            
+            <h3>2. Third-Party Services</h3>
+            <p>Our app integrates trusted third-party services that may collect information used to identify you, perform backend tasks, or serve ads. These services operate under their own individual privacy policies:</p>
+            <ul>
+                <li>
+                    <strong>Supabase:</strong> We utilize Supabase for our cloud-hosted database, storage solutions, and user authentication infrastructure. When you create an account or store personal data inside the app, this data is securely transmitted and managed in accordance with Supabase's strict privacy and security standards.
+                </li>
+                <li>
+                    <strong>AdMob (Google):</strong> We display advertisements using Google AdMob to help fund development. AdMob may utilize unique device identifiers, advertising IDs, and cookies to deliver personalized or non-personalized advertisements, track ad performance, and analyze generalized traffic.
+                </li>
+            </ul>
+
+            <h3>3. Data Security</h3>
+            <p>We value your trust in providing us with your information. We endeavor to use commercially acceptable means of protecting it. However, please remember that no method of transmission over the internet, or method of electronic storage, is 100% secure, and we cannot guarantee absolute security.</p>
+
+            <h3>4. Children's Privacy</h3>
+            <p>These Services do not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children under 13. In the case we discover that a child under 13 has provided us with personal information, we immediately delete this from our servers.</p>
+        </div>
+
+        <!-- Terms of Service Card -->
+        <div id="terms" class="card">
+            <h2>Terms of Service</h2>
+            <p>Please read these Terms of Service carefully before using the Smart X Ethiopian application. Your access to and use of the Service is conditioned on your acceptance of and compliance with these Terms.</p>
+            
+            <h3>1. Agreement to Terms</h3>
+            <p>By accessing or using our application, you confirm that you agree to be bound by these Terms. If you disagree with any part of the terms, you must discontinue your use of the application immediately.</p>
+            
+            <h3>2. User Conduct</h3>
+            <p>As a user of Smart X Ethiopian, you agree to use the application strictly for lawful purposes. You agree not to engage in any of the following prohibited behaviors:</p>
+            <ul>
+                <li>Attempting to disrupt, compromise, or bypass any security features of the application.</li>
+                <li>Using automated systems (such as bots, scrapers, or scripts) to harvest or extract data from our services or database architectures.</li>
+                <li>Decompiling, reverse-engineering, or copying the proprietary source code of the application.</li>
+                <li>Using the application to disseminate hate speech, harassment, or unlawful content.</li>
+            </ul>
+
+            <h3>3. Intellectual Property</h3>
+            <p>The Smart X Ethiopian application, including its original content, features, layout, and functionality, remains the exclusive property of Hab IT Solutions and its licensors. Our trademarks and trade dress may not be used in connection with any product or service without prior written consent.</p>
+
+            <h3>4. Limitation of Liability</h3>
+            <p>In no event shall Hab IT Solutions, nor its directors, developers, or affiliates, be liable for any indirect, incidental, special, consequential, or punitive damages, including without limitation, loss of profits, data, use, goodwill, or other intangible losses, resulting from (i) your access to or use of or inability to access or use the Service; (ii) any conduct or content of any third party on the Service; or (iii) any content obtained from the Service.</p>
+
+            <h3>5. Changes to These Terms</h3>
+            <p>We reserve the right, at our sole discretion, to modify or replace these Terms at any time. We will indicate revisions by updating the "Last Updated" date displayed at the top of this page.</p>
+        </div>
+
+        <!-- Contact Us Card -->
+        <div id="contact" class="card">
+            <h2>Contact Us</h2>
+            <p>If you have any questions, concerns, or requests regarding this Privacy Policy or our Terms of Service, please reach out to us using the official channels below.</p>
+            
+            <div class="contact-grid">
+                <div class="contact-item">
+                    <div class="contact-label">Developer</div>
+                    <div class="contact-value">Habtamu Yifiru</div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-label">Company</div>
+                    <div class="contact-value">Hab IT Solutions</div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-label">Phone</div>
+                    <div class="contact-value"><a href="tel:0992480372">0992480372</a></div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-label">Telegram</div>
+                    <div class="contact-value"><a href="https://t.me/HabIT_Dev" target="_blank" rel="noopener noreferrer">@HabIT_Dev</a></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer>
+            <p>&copy; <span id="current-year"></span> Hab IT Solutions. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            // Automatically generate and format a dynamic "Last Updated" date based on the current system date.
+            const dateOptions = { year: 'numeric', month: 'long', day: 'numeric' };
+            const today = new Date();
+            
+            // Output formatted date (e.g., "October 24, 2023")
+            document.getElementById('last-updated-date').textContent = today.toLocaleDateString('en-US', dateOptions);
+            
+            // Set current year in the footer
+            document.getElementById('current-year').textContent = today.getFullYear();
+        });
+    </script>
+</body>
+</html>
